@@ -437,19 +437,19 @@ http://31.43.191.125:8080/VIP0123169090549110/b3b9f4617f49/248
 #EXTINF:-1 tvg-logo=" https://i.ibb.co/R4LBVWP/dazn4.png" tvg-id="DAZN 4 HD" group-title="DAZN", DAZN 4
 
 
-#EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStsHrcaV0DdDkH0qgp1Le9U8d-tZqzEr7t2zJNrUho5g&s" tvg-id="Baloncesto " group-title=" Baloncesto  ", M+ Baloncesto
+EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStsHrcaV0DdDkH0qgp1Le9U8d-tZqzEr7t2zJNrUho5g&s" tvg-id="Baloncesto " group-title=" Baloncesto  ", M+ Baloncesto
 http://elmatematicoeseljotodejc.neospaxy.top:8080/881708515658002/e9fb635934ee/74020
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStsHrcaV0DdDkH0qgp1Le9U8d-tZqzEr7t2zJNrUho5g&s " tvg-id="Baloncesto " group-title=" Baloncesto ", M+ Baloncesto 2
+EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStsHrcaV0DdDkH0qgp1Le9U8d-tZqzEr7t2zJNrUho5g&s " tvg-id="Baloncesto " group-title=" Baloncesto ", M+ Baloncesto 2
 http://elmatematicoeseljotodejc.neospaxy.top:8080/881708515658002/e9fb635934ee/74022
-#EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
+EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
 http://neosfpoo.top:8080/live/92171570506272/81739999267749/58325.ts
-#EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
+EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
 http://voohocep.top:8080/VIP0168175381627029/89vx3679r5y8/128955
-#EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
+EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
 http://aapqes.top:8080/PKFAWLsShA8P/27rgAXtbpTz5/76419
-#EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
+EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
 https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/45071.ts
-#EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
+EXTINF:-1 tvg-logo=" https://i.postimg.cc/0NFJD9VK/motogp-dazn.webp"group-title=" MOTO GP",DAZN MOTO GP
 http://teamloscuatri.neoezao.top:8080/live/7261773518281/3ec6553cab0c/70905.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" tvg-id="DAZN F1 HD" group-title="FORMULA 1", DAZN F1
 https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/70.ts
@@ -457,13 +457,13 @@ https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/70.ts
 http://abascal.presi.neonqptan.top:8080/5571740680019687/e49d8e62410a/57486
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" tvg-id="DAZN F1 HD" group-title="FORMULA 1", DAZN F1
 http://aapqes.top:8080/PKFAWLsShA8P/27rgAXtbpTz5/76415
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 1
+EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 1
 http://neosfpoo.top:8080/live/92171570506272/81739999267749/5607.ts
-#EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 1
+EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 1
 http://voohocep.top:8080/VIP015171736011911292/c587c6c09100/281
-#EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 2
+EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 2
 http://neosfpoo.top:8080/live/92171570506272/81739999267749/5608.ts
-#EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 2
+EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", EUROSPORT 2
 http://voohocep.top:8080/VIP015171736011911292/c587c6c09100/282
 #EXTINF:-1tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" tvg-id="M+ Liga de Campeones HD" group-title="LIGA DE CAMPEONES", ML  CAMPEONES
 http://neodneoxqha.top:8080/55179507710859/azn3u5tq9kvb/57560
