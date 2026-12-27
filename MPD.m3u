@@ -10,12 +10,6 @@ http://31.43.191.125:8080/VIP01982171683203180/684016ca5a28/135684
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFEZPtDW5qNDN24g5Si6oz0l3njaHUGyftdw&s " tvg-id="TVE Inter." group-title="TVE Internacional",TVE Internacional
 http://31.43.191.125:8080/VIP01982171683203180/684016ca5a28/99566
 /5758.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ES: CASTILLA LA MANCHA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/cmm.png" group-title="ES | AUTONOMICOS",ES: CASTILLA LA MANCHA
-#EXTGRP:ES | AUTONOMICOS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77249
-#EXTINF:-1 tvg-id="" tvg-name="ES: A PUNT" tvg-logo="https://docdog.top/logo/countries/es/A_PUNT.png" group-title="ES | AUTONOMICOS",ES: A PUNT
-#EXTGRP:ES | AUTONOMICOS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77250
 #EXTINF:-1 tvg-id="m1sd.movistarplus.es" tvg-name="ES: (FHD) DAZN 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_1.png" group-title="ES | DAZN DEPORTES",ES: (FHD) DAZN 1
 #EXTGRP:ES | DAZN DEPORTES
 http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/76987
@@ -55,99 +49,6 @@ http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/76998
 #EXTINF:-1 tvg-id="Unbeaten" tvg-name="ES: UNBEATEN HD" tvg-logo="https://docdog.top/logo/countries/new/es/other/UNBEATEN.png" group-title="ES | DAZN DEPORTES",ES: UNBEATEN HD
 #EXTGRP:ES | DAZN DEPORTES
 http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/76999
-#EXTINF:-1 tvg-id="EUROSPORT 1 HD" tvg-name="ES: EUROSPORT 1 FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_1.png" group-title="ES | DEPORTES OTROS",ES: EUROSPORT 1 FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77032
-#EXTINF:-1 tvg-id="EUROSPORT 1 HD" tvg-name="ES: EUROSPORT 1 HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_1.png" group-title="ES | DEPORTES OTROS",ES: EUROSPORT 1 HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77033
-#EXTINF:-1 tvg-id="EUROSPORT 2 HD" tvg-name="ES: EUROSPORT 2 FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_2.png" group-title="ES | DEPORTES OTROS",ES: EUROSPORT 2 FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77034
-#EXTINF:-1 tvg-id="EUROSPORT 2 HD" tvg-name="ES: EUROSPORT 2 HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_2.png" group-title="ES | DEPORTES OTROS",ES: EUROSPORT 2 HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77035
-#EXTINF:-1 tvg-id="gol.movistarplus.es" tvg-name="ES: GOL PLAY FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/GOL_PLAY.png" group-title="ES | DEPORTES OTROS",ES: GOL PLAY FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77036
-#EXTINF:-1 tvg-id="gol.movistarplus.es" tvg-name="ES: GOL PLAY HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/GOL_PLAY.png" group-title="ES | DEPORTES OTROS",ES: GOL PLAY HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77037
-#EXTINF:-1 tvg-id="Teledeporte HD" tvg-name="ES: TELEDEPORTE FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Teledeporte.png" group-title="ES | DEPORTES OTROS",ES: TELEDEPORTE FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77038
-#EXTINF:-1 tvg-id="Teledeporte HD" tvg-name="ES: TELEDEPORTE HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Teledeporte.png" group-title="ES | DEPORTES OTROS",ES: TELEDEPORTE HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77039
-#EXTINF:-1 tvg-id="Real Madrid TV HD" tvg-name="ES: REAL MADRID TV FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Real_Madrid_TV.png" group-title="ES | DEPORTES OTROS",ES: REAL MADRID TV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77040
-#EXTINF:-1 tvg-id="Real Madrid TV HD" tvg-name="ES: REAL MADRID TV HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Real_Madrid_TV.png" group-title="ES | DEPORTES OTROS",ES: REAL MADRID TV HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77041
-#EXTINF:-1 tvg-id="Ubeat" tvg-name="ES: UBEAT FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Ubeat.png" group-title="ES | DEPORTES OTROS",ES: UBEAT FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77042
-#EXTINF:-1 tvg-id="Ubeat" tvg-name="ES: UBEAT HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Ubeat.png" group-title="ES | DEPORTES OTROS",ES: UBEAT HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77043
-#EXTINF:-1 tvg-id="Betis TV" tvg-name="ES: BETIS TV FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/BETISTV.png" group-title="ES | DEPORTES OTROS",ES: BETIS TV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77044
-#EXTINF:-1 tvg-id="Betis TV" tvg-name="ES: BETIS TV HD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/BETISTV.png" group-title="ES | DEPORTES OTROS",ES: BETIS TV HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77045
-#EXTINF:-1 tvg-id="" tvg-name="ES: RALLY TV FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/RallyTv.png" group-title="ES | DEPORTES OTROS",ES: RALLY TV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77046
-#EXTINF:-1 tvg-id="MMA TV" tvg-name="ES: MMA TV FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/MMA_TV.png" group-title="ES | DEPORTES OTROS",ES: MMA TV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77047
-#EXTINF:-1 tvg-id="bbgea.movistarplus.es" tvg-name="ES: BBC TOP GEAR FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/BBC_TOP_GEAR.png" group-title="ES | DEPORTES OTROS",ES: BBC TOP GEAR FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77048
-#EXTINF:-1 tvg-id="bbgea.movistarplus.es" tvg-name="ES: BBC TOP GEAR HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/BBC_TOP_GEAR.png" group-title="ES | DEPORTES OTROS",ES: BBC TOP GEAR HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77049
-#EXTINF:-1 tvg-id="Horse TV" tvg-name="ES: HORSE TV FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/HORSE_TV.png" group-title="ES | DEPORTES OTROS",ES: HORSE TV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77050
-#EXTINF:-1 tvg-id="Horse TV" tvg-name="ES: HORSE TV HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/HORSE_TV.png" group-title="ES | DEPORTES OTROS",ES: HORSE TV HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77051
-#EXTINF:-1 tvg-id="Nautica Channel" tvg-name="ES: NAUTICAL CHANNEL FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/NAUTICAL_CHANNEL.png" group-title="ES | DEPORTES OTROS",ES: NAUTICAL CHANNEL FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77052
-#EXTINF:-1 tvg-id="Nautica Channel" tvg-name="ES: NAUTICAL CHANNEL HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/NAUTICAL_CHANNEL.png" group-title="ES | DEPORTES OTROS",ES: NAUTICAL CHANNEL HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77053
-#EXTINF:-1 tvg-id="Moto ADV" tvg-name="ES: MOTO ADV FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/MOTO_ADV.png" group-title="ES | DEPORTES OTROS",ES: MOTO ADV FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77054
-#EXTINF:-1 tvg-id="Moto ADV" tvg-name="ES: MOTO ADV HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/MOTO_ADV.png" group-title="ES | DEPORTES OTROS",ES: MOTO ADV HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77055
-#EXTINF:-1 tvg-id="" tvg-name="ES: RUGBY SPAIN FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/RUGBY_SPAIN.png" group-title="ES | DEPORTES OTROS",ES: RUGBY SPAIN FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77056
-#EXTINF:-1 tvg-id="" tvg-name="ES: RUGBY SPAIN HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/RUGBY_SPAIN.png" group-title="ES | DEPORTES OTROS",ES: RUGBY SPAIN HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77057
-#EXTINF:-1 tvg-id="" tvg-name="ES: TENNIS CHANNEL FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/TENNIS_CHANNEL.png" group-title="ES | DEPORTES OTROS",ES: TENNIS CHANNEL FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77058
-#EXTINF:-1 tvg-id="" tvg-name="ES: TENNIS CHANNEL HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/TENNIS_CHANNEL.png" group-title="ES | DEPORTES OTROS",ES: TENNIS CHANNEL HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77059
-#EXTINF:-1 tvg-id="" tvg-name="ES: ESPN DEPORTES FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/ESPN_DEPORTES.png" group-title="ES | DEPORTES OTROS",ES: ESPN DEPORTES FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77060
-#EXTINF:-1 tvg-id="" tvg-name="ES: MYPADEL FHD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/MYPADEL.png" group-title="ES | DEPORTES OTROS",ES: MYPADEL FHD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77061
-#EXTINF:-1 tvg-id="" tvg-name="ES: MYPADEL HD" tvg-logo="https://docdog.top/logo/countries/new/es/movistar/MYPADEL.png" group-title="ES | DEPORTES OTROS",ES: MYPADEL HD
-#EXTGRP:ES | DEPORTES OTROS
-http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/77062
 #EXTINF:-1 tvg-id="tve.movistarplus.es" tvg-name="ES: LA 1 FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_1.png" group-title="ES | GENERALISTAS",ES: LA 1 FHD
 #EXTGRP:ES | GENERALISTAS
 http://sfnooesvp.top:8080/es5961771706398/02bf4ea7d3dd/76781
