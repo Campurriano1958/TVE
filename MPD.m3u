@@ -1095,17 +1095,17 @@ http://neospaxy.top:8080/97172700864740/61738959416841/5743
 http://neospaxy.top:8080/97172700864740/61738959416841/5688
 #EXTINF:-1 tvg-id="BE MAD" tvg-name="ES: BE MAD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/BE_MAD.png" group-title="TDT",BE MAD
 http://neospaxy.top:8080/97172700864740/61738959416841/5561
-#EXTINF:-1 tvg-logo=" http://s3.i3ns.net:2052/portal/picon/2022-11/0f3011bf3bef15d3ab6682250a2ec21f.png  "tvg-id="La resistencia" group-title="Generalista",LA Resistencia
+#EXTINF:-1 tvg-logo=" http://s3.i3ns.net:2052/portal/picon/2022-11/0f3011bf3bef15d3ab6682250a2ec21f.png  "tvg-id="La resistencia" group-title="TDT",LA Resistencia
 http://iptvtree.net:8080/live/F12744/346751ce/286800.ts
-#EXTINF:-1 tvg-id="IberaliaTV.es" tvg-name="ES: M+ ACCIÓN" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Accion.png" group-title="Generalista",M+ ACCIÓN
+#EXTINF:-1 tvg-id="IberaliaTV.es" tvg-name="ES: M+ ACCIÓN" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Accion.png" group-title="TDT",M+ ACCIÓN
 http://neospaxy.top:8080/97172700864740/61738959416841/5632
-#EXTINF:-1 tvg-id="CanalPlusSeries.sp" tvg-name="ES: M+ HITS" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_HITS.png" group-title="Generalista", M+ HITS
+#EXTINF:-1 tvg-id="CanalPlusSeries.sp" tvg-name="ES: M+ HITS" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_HITS.png" group-title="TDT", M+ HITS
 http://neospaxy.top:8080/97172700864740/61738959416841/5675
-#EXTINF:-1 tvg-id="LA 1" tvg-name="ES: M+ INDIE" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Indie.png" group-title="Generalista",M+ INDIE
+#EXTINF:-1 tvg-id="LA 1" tvg-name="ES: M+ INDIE" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Indie.png" group-title="TDT",M+ INDIE
 http://neospaxy.top:8080/97172700864740/61738959416841/57282
-#EXTINF:-1 tvg-id="LA 1" tvg-name="ES: M+ CINE ESPAÃ‘OL" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Cine_Español.png" group-title="Generalista", M+ CINE ESPAÑOL
+#EXTINF:-1 tvg-id="LA 1" tvg-name="ES: M+ CINE ESPAÃ‘OL" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Cine_Español.png" group-title="TDT", M+ CINE ESPAÑOL
 http://neospaxy.top:8080/97172700864740/61738959416841/5633
-#EXTINF:-1tvg-logo="https://sporttroll-web.netlify.app/MovistarEstrenos.jpg" tvg-id=" m+estrenos"tvg-title="Generalista:,M+Estrenos
+#EXTINF:-1tvg-logo="https://sporttroll-web.netlify.app/MovistarEstrenos.jpg" tvg-id=" m+estrenos"tvg-title="TDT:,M+Estrenos
 http://neospaxy.top:8080/97172700864740/61738959416841/58330
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" tvg-id="M+ LaLiga TV HD" group-title="LA LIGA", M+ LaLiga 
 http://31.43.191.142:8080/9171771840974/2f70a9137477/5758
