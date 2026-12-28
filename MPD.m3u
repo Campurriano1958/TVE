@@ -1038,7 +1038,7 @@ http://neospaxy.top:8080/97172700864740/61738959416841/5622
 #EXTINF:-1 tvg-id="" tvg-name="La 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/La_1_HD_TVE.png/640px-La_1_HD_TVE.png" group-title=" TDT  ",La 1 HD
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 EXTINF:-1 tvg-id="" tvg-name="LA 1 HD opciÃ³n 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/La_1_HD_TVE.png/640px-La_1_HD_TVE.png" group-title=" TDT ",La 1 HD 
-http://p2premium.club/live/3MPremJorgeP25/6LFShuJ43z/110039.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
 EXTINF:-1 tvg-id="" tvg-name="La 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/La_1_HD_TVE.png/640px-La_1_HD_TVE.png" group-title="  TDT ",La 1 HD
 http://p2premium.club/live/3MPremJorgeP25/6LFShuJ43z/110038.m3u8
 EXTINF:-1 tvg-id="" tvg-name="LA 1 FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/La_1_HD_TVE.png/640px-La_1_HD_TVE.png" group-title="  TDT ",La 1 FHD
@@ -1081,7 +1081,8 @@ http://p2premium.club/live/3MPremJorgeP25/6LFShuJ43z/317171.m3u8
 https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/49689.ts
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b5/LaSiete_2009.svg/revision/latest/scale-to-width-down/209?cb=20251105165917  " tvg-id="La Siete HD" group-title="TDT", LA Siete
 http://31.43.191.125:8080/VIP0168169591057624/dcdb2aefd1cd/650
-https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/49689.tsEXTINF:-1tvg-logo=" https://upload.wikimedia.org/wikipedia/commons/1/10/Canal_Sur_Andaluc%C3%ADa_SAT.png "tvg-id="Canal Andalucia"group-title="TDT",Canal Sur Andalucia
+https://lastpry.mysecuritycamera.com:16631/live/suiza8/6657e/49689.ts
+EXTINF:-1tvg-logo=" https://upload.wikimedia.org/wikipedia/commons/1/10/Canal_Sur_Andaluc%C3%ADa_SAT.png "tvg-id="Canal Andalucia"group-title="TDT",Canal Sur Andalucia
 http://neospaxy.top:8080/751667783802229039/81701340738166/5576
 #EXTINF:-1tvg-logo=" https://upload.wikimedia.org/wikipedia/commons/1/10/Canal_Sur_Andaluc%C3%ADa_SAT.png "tvg-id="Canal Sur Andalucia"group-title="TDT",Canal Sur Andalucia
 http://teamloscuatri.neoezao.top:8080/live/7261773518281/3ec6553cab0c/5576.m3u8
